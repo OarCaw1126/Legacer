@@ -1,0 +1,8 @@
+Origin: Torxed Repo
+Label: Torxed
+Suite: stable
+Version: 1.0
+Codename: Torxed
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: An Repo That Have Tweaks And Apps
